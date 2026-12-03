@@ -42,6 +42,19 @@ commit the following to the consuming repo's `.claude/settings.json`:
 }
 ```
 
+### Pick Up Updates
+
+When a new version of a plugin is merged here, consumers do not need to change anything in their repositories.
+Installed plugins are cached per user, not committed, so each user pulls updates in their own session:
+
+```
+claude plugin marketplace update neatplatform-skills  # Refresh the marketplace catalog
+claude plugin update dev@neatplatform-skills          # Update an installed plugin to the latest version
+```
+
+Then restart the session to load the new version.
+Updates are only detected when the plugin's `version` is bumped.
+
 ## Available Plugins
 
 | Plugin  | Description                                                            |
