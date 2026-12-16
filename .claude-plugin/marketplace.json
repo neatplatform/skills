@@ -10,7 +10,12 @@
     {
       "name": "dev",
       "source": "./plugins/dev",
-      "description": "Developer skills for coding, testing, and troubleshooting workflows"
+      "description": "General-purpose developer skills for coding and managing repositories"
+    },
+    {
+      "name": "go",
+      "source": "./plugins/go",
+      "description": "Go development skills for scaffolding, generating code, and managing dependencies"
     },
     {
       "name": "infra",
