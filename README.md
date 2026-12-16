@@ -57,10 +57,11 @@ Updates are only detected when the plugin's `version` is bumped.
 
 ## Available Plugins
 
-| Plugin  | Description                                                            |
-|---------|------------------------------------------------------------------------|
-| `dev`   | Developer skills for coding, testing, and troubleshooting workflows    |
-| `infra` | Infrastructure skills for provisioning and maintaining cloud resources |
+| Plugin  | Description                                                                       |
+|---------|-----------------------------------------------------------------------------------|
+| `dev`   | General-purpose developer skills for coding and managing repositories             |
+| `go`    | Go development skills for scaffolding, generating code, and managing dependencies |
+| `infra` | Infrastructure skills for provisioning and maintaining cloud resources            |
 
 ## Adding New Skills
 

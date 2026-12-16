@@ -1,0 +1,9 @@
+{
+  "name": "go",
+  "description": "Go development skills for scaffolding, generating code, and managing dependencies",
+  "version": "0.1.0",
+  "author": {
+    "name": "Platform Engineering",
+    "email": "skills@neatplatform.dev"
+  }
+}
